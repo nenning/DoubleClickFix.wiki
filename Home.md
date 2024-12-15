@@ -10,6 +10,6 @@ Welcome to the Double-Click Fix wiki!
 - try in-app purchase (just out of interest: "buy me a coffee")
 
 # Creating a release
-git tag -a v1.0.1.0
+`git tag -a v1.0.1.0`
 
-git push origin v1.0.1.0
+`git push origin v1.0.1.0`
