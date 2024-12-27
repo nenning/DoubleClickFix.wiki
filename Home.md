@@ -7,9 +7,9 @@ Welcome to the Double-Click Fix wiki!
 - show UI at first launch (if app is not registered or settings don't exist)? Or register app for startup automatically (on install?)
 
 ## Tests on github
-- run tests in github action. See 
--- [https://github.com/robrich/net-testing-xunit-moq](https://github.com/robrich/net-testing-xunit-moq)
--- [https://www.youtube.com/watch?v=j91wIZPpHs8&t=1s&ab_channel=NDCConferences](https://www.youtube.com/watch?v=j91wIZPpHs8&t=1s&ab_channel=NDCConferences)
+Run tests in github action. See 
+- [https://github.com/robrich/net-testing-xunit-moq](https://github.com/robrich/net-testing-xunit-moq)
+- [https://www.youtube.com/watch?v=j91wIZPpHs8&t=1s&ab_channel=NDCConferences](https://www.youtube.com/watch?v=j91wIZPpHs8&t=1s&ab_channel=NDCConferences)
 
 # Other ideas 
 ## for store
