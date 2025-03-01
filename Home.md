@@ -14,8 +14,3 @@ Run tests in github action. See
 ## for Microsoft Store
 - add github link to UI
 - try in-app purchase (just out of interest: "buy me a coffee")
-
-# Creating a release
-`git tag -a v1.0.1.0`
-
-`git push origin v1.0.1.0`
