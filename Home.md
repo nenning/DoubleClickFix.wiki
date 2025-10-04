@@ -1,11 +1,14 @@
 Welcome to the Double-Click Fix wiki!
 
+# Known Issues
+Touchpads & Touchscreens might not work as expected
+Short flicker when the app is launched before it is minimized to the background
+
 # Planned features
 None
 
 # Ideas 
 Upgrade github actions.
-- integrate virustotal check
 
 ### Tests on github
 Run tests in github action. See 
