@@ -9,6 +9,9 @@ None
 
 # Ideas 
 Upgrade github actions.
+UI
+- Have the checkboxes in the dropdown
+- auto-save
 
 ### Tests on github
 Run tests in github action. See 
